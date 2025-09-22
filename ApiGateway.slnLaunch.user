@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TicketsAPI\\TicketsAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UsuariosAPI\\UsuariosAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
