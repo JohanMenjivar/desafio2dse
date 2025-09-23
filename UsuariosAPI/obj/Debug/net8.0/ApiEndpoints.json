@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "UsuariosAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "UsuariosAPI.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "UsuariosAPI.Controllers.UsuariosController",
     "Method": "RegistrarUsuario",
     "RelativePath": "api/usuarios",

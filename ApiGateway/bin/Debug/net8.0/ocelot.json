@@ -38,6 +38,12 @@
       "FileCacheOptions": {
         "TtlSeconds": 300,
         "Region": "closedTicketsCache"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": true,
+        "Period": "1m",
+        "Limit": 5,
+        "ClientIdHeader": "UserId"
       }
     },
     {
@@ -62,7 +68,11 @@
         }
       ],
       "UpstreamPathTemplate": "/tickets/usuario/{idUsuario}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": [ "GET" ],
+      "FileCacheOptions": {
+        "TtlSeconds": 300,
+        "Region": "closedTicketsCache"
+      }
     },
     {
       "DownstreamPathTemplate": "/api/tickets/{id}/estado",
@@ -75,15 +85,44 @@
       ],
       "UpstreamPathTemplate": "/tickets/{id}/estado",
       "UpstreamHttpMethod": [ "PUT" ]
+    },
+    {
+      "DownstreamPathTemplate": "/api/tickets/{id}/cerrar",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7213
+        }
+      ],
+      "UpstreamPathTemplate": "/tickets/{id}/cerrar",
+      "UpstreamHttpMethod": [ "PUT" ],
+      "FileCacheOptions": {
+        "TtlSeconds": 300,
+        "Region": "closedTicketsCache"
+      }
+    },
+    {
+      "DownstreamPathTemplate": "/api/auth/login",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7011
+        }
+      ],
+      "UpstreamPathTemplate": "/auth/login",
+      "UpstreamHttpMethod": [ "POST" ]
     }
   ],
   "GlobalConfiguration": {
     "BaseUrl": "https://localhost:5000",
     "RateLimitOptions": {
-      "ClientWhitelist": [],
       "EnableRateLimiting": true,
       "Period": "1m",
-      "Limit": 5
+      "Limit": 5,
+      "ClientIdHeader": "UserId",
+      "ClientWhitelist": []
     }
   }
 }

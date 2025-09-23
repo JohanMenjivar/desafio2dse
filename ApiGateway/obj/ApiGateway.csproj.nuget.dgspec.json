@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\johan\\Desktop\\desafio 2 dse\\ApiGateway\\ApiGateway\\ApiGateway.csproj": {}
+    "E:\\Desafio02\\ApiGateway\\ApiGateway.csproj": {}
   },
   "projects": {
-    "C:\\Users\\johan\\Desktop\\desafio 2 dse\\ApiGateway\\ApiGateway\\ApiGateway.csproj": {
+    "E:\\Desafio02\\ApiGateway\\ApiGateway.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\johan\\Desktop\\desafio 2 dse\\ApiGateway\\ApiGateway\\ApiGateway.csproj",
+        "projectUniqueName": "E:\\Desafio02\\ApiGateway\\ApiGateway.csproj",
         "projectName": "ApiGateway",
-        "projectPath": "C:\\Users\\johan\\Desktop\\desafio 2 dse\\ApiGateway\\ApiGateway\\ApiGateway.csproj",
-        "packagesPath": "C:\\Users\\johan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\johan\\Desktop\\desafio 2 dse\\ApiGateway\\ApiGateway\\obj\\",
+        "projectPath": "E:\\Desafio02\\ApiGateway\\ApiGateway.csproj",
+        "packagesPath": "C:\\Users\\diazg\\.nuget\\packages\\",
+        "outputPath": "E:\\Desafio02\\ApiGateway\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\diazg\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -86,7 +86,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
